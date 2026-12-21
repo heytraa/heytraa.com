@@ -31,26 +31,26 @@ export function SimpleProfileStory() {
       <div className="space-y-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed sm:leading-7">
         <p>
           {lang === "id"
-            ? "Putra Rizky Nugraha adalah seorang Fullstack Developer yang membangun fondasi teknis secara mandiri sembari bekerja penuh waktu di luar industri teknologi — melalui pembelajaran terarah, eksperimen langsung, dan proyek-proyek riil. Fokus utama saya saat ini adalah backend development menggunakan Golang (Fiber, GORM), menerapkan prinsip Clean Architecture dan Modular Monolith untuk membangun sistem yang scalable dan mudah dipelihara. Di sisi frontend, saya menggunakan React dan TypeScript untuk merancang antarmuka yang responsif dan terstruktur dengan baik. Keterampilan ini telah divalidasi melalui pengalaman magang riil, di mana saya turut membangun REST API e-commerce siap produksi."
-            : "Putra Rizky Nugraha is a Fullstack Developer who has built my technical foundation independently while working full-time outside the tech industry — through self-directed learning, hands-on experimentation, and real-world projects. My primary focus right now is backend development using Golang (Fiber, GORM), applying Clean Architecture and Modular Monolith principles to build systems that are scalable and maintainable. On the frontend side, I use React and TypeScript to build responsive, well-structured interfaces. These skills have been validated through real-world engineering experience, including building production-ready e-commerce REST APIs."}
+            ? "Putra Rizky Nugraha adalah seorang Software Developer & Fullstack Engineer yang membangun fondasi teknis secara mandiri — melalui pembelajaran terarah, eksperimen langsung, dan proyek-proyek riil — hingga bertransisi penuh ke peran Software Developer profesional. Fokus utama saya saat ini adalah backend engineering dan sistem AI produksi menggunakan Golang (Fiber, GORM) dengan prinsip Clean Architecture & Modular Monolith, serta Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector). Di sisi frontend, saya menggunakan React, Next.js, dan TypeScript untuk merancang antarmuka yang responsif dan terstruktur dengan baik."
+            : "Putra Rizky Nugraha is a Software Developer & Fullstack Engineer who built his technical foundation independently — through self-directed learning, hands-on experimentation, and real-world projects — before transitioning full-time into professional software engineering. My primary focus right now is backend architecture and production AI systems using Golang (Fiber, GORM) with Clean Architecture & Modular Monolith principles, paired with Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector). On the frontend side, I use React, Next.js, and TypeScript to build responsive, well-structured interfaces."}
         </p>
 
         <p>
           {lang === "id"
-            ? "Jalur saya menuju rekayasa perangkat lunak sebenarnya berawal dari latar belakang yang berbeda — pemeliharaan elektrikal dan elektronika industri — sebelum akhirnya saya memutuskan untuk beralih karier dan mendalami software development secara penuh."
-            : "My path toward software engineering actually started from a different background — electrical/electronics maintenance — before I decided to make a career shift and pursue software development full-on."}
+            ? "Jalur saya menuju rekayasa perangkat lunak berawal dari latar belakang yang berbeda — pemeliharaan elektrikal dan elektronika industri — yang membentuk disiplin troubleshooting sistematis sebelum akhirnya saya bertransisi penuh menjadi Software Developer."
+            : "My path into software engineering started from a different background — industrial electronics and electrical maintenance — which shaped my systematic troubleshooting discipline before transitioning full-time into a Software Developer role."}
         </p>
 
         <p>
           {lang === "id"
-            ? "Selain itu, Putra Rizky Nugraha juga aktif mengeksplorasi integrasi AI/LLM ke dalam sistem yang dibangun, termasuk implementasi Retrieval-Augmented Generation (RAG) dan vector database, yang dikembangkan melalui proyek open-source pribadi. Beberapa proyek yang saat ini sedang dikerjakan meliputi aplikasi asisten percakapan AI untuk pelaporan kendala infrastruktur dengan backend Go/Fiber dan integrasi LangGraph, serta bereksperimen membangun tool AI coding CLI sendiri dan infrastruktur self-hosted untuk mendeploy produk yang dikembangkan."
-            : "Beyond that, Putra Rizky Nugraha is also actively exploring AI/LLM integration into the systems I build, including implementing Retrieval-Augmented Generation (RAG) and vector databases, which I've developed through a personal open-source project. Some of the projects I'm currently working on include an AI conversational assistant app for reporting infrastructure issues, with a Go/Fiber backend and LangGraph integration, as well as experimenting with building my own AI coding CLI tool and self-hosted infrastructure for deploying the products I develop."}
+            ? "Di ranah AI engineering, Putra Rizky Nugraha merancang dan membangun arsitektur microservice AI siap produksi — mencakup Deterministic Parallel LangGraph workflows, Hybrid RAG (PostgreSQL + pgvector & Qdrant), pemisahan pemrosesan multimodal Vision & OCR dengan verifikasi kalkulasi deterministik di Pure Python, tiered LLM routing dengan anti-DLP, serta observability dan tata kelola biaya LLM menggunakan Langfuse."
+            : "In AI engineering, Putra Rizky Nugraha designs and builds production-ready AI microservices — spanning Deterministic Parallel LangGraph workflows, Hybrid RAG (PostgreSQL + pgvector & Qdrant), decoupled multimodal Vision & OCR processing with deterministic Pure Python verification, tiered LLM routing with anti-DLP sanitization, and per-node LLM observability & cost governance with Langfuse."}
         </p>
 
         <p>
           {lang === "id"
-            ? "Putra Rizky Nugraha adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi baru secara independen, serta memiliki komitmen penuh untuk membangun karier jangka panjang sebagai Software Engineer profesional."
-            : "Putra Rizky Nugraha is a self-driven learner, accustomed to exploring new technologies independently, and fully committed to building a long-term career as a professional Software Engineer."}
+            ? "Putra Rizky Nugraha adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi baru secara independen, serta memiliki komitmen penuh untuk membangun sistem perangkat lunak yang andal, aman, dan siap skala."
+            : "Putra Rizky Nugraha is a self-driven learner, accustomed to exploring new technologies independently, and fully committed to engineering reliable, secure, and scalable software systems."}
         </p>
       </div>
     </section>

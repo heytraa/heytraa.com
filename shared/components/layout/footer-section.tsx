@@ -50,8 +50,8 @@ export function FooterSection() {
             {/* Personalized Authentic Bio */}
             <p className="text-xs sm:text-[13px] text-slate-500 dark:text-slate-400 leading-relaxed max-w-sm">
               {lang === "id"
-                ? "Full-stack developer yang berfokus pada rekayasa backend Golang berkonkurensi tinggi, sistem web modern type-safe, dan eksplorasi produk AI mandiri."
-                : "Full-stack developer focused on high-concurrency Golang backends, type-safe modern web systems, and autonomous AI-driven products."}
+                ? "Software Developer yang berfokus pada backend polyglot (Golang & Python), sistem web modern type-safe, dan arsitektur AI siap produksi."
+                : "Software Developer focused on polyglot backends (Golang & Python), type-safe modern web systems, and production-ready AI architectures."}
             </p>
 
             {/* Social Circle Buttons */}

@@ -88,6 +88,69 @@ export interface StructuredCertificationItem {
 
 export const simpleExperienceData: StructuredExperienceItem[] = [
   {
+    id: "skm-software-developer",
+    role: {
+      id: "Software Developer",
+      en: "Software Developer",
+    },
+    company: "PT Setya Kuliner Mandiri",
+    location: "Bekasi, Indonesia ID",
+    period: "Nov 2026 - Sekarang",
+    duration: {
+      id: "Sedang Berjalan",
+      en: "Present",
+    },
+    type: {
+      id: "Penuh Waktu",
+      en: "Full-time",
+    },
+    workMode: {
+      id: "Onsite",
+      en: "Onsite",
+    },
+    initials: "SKM",
+    logo: "/images/experience/skm.jpg",
+    accentColor: "#689F99",
+    tasks: {
+      id: [
+        "Merancang dan membangun microservice AI berbasis Python (FastAPI, Pydantic v2, LangGraph) yang terisolasi di belakang Go Modular Monolith (Fiber v3, GORM) melalui Docker private network, dengan aturan zero direct DB write, propagasi multi-tenant & RBAC, SSRF media allowlisting, serta autentikasi internal fail-closed.",
+        "Mengembangkan pipeline audit otomatis asinkron berbasis Deterministic Parallel LangGraph yang ditopang worker Taskiq + Redis (idempotent job locking, exponential backoff retry, dan fail-safe callback agar transaksi utama tetap berjalan saat layanan AI bermasalah).",
+        "Memisahkan pemrosesan multimodal antara inspeksi visual (Gemini Vision) dan ekstraksi dokumen OCR-first (OSS OXR), lalu mendelegasikan seluruh perhitungan finansial, validasi deviasi, dan deteksi duplikat SHA-256 ke modul Pure Python deterministik (zero LLM math).",
+        "Membangun Hybrid RAG Knowledge Base berbasis PostgreSQL + pgvector dengan metadata filtering dan normalisasi satuan kanonik, serta asisten AI multi-jalur dengan tiered LLM routing (Lite/Flash/Pro), memori sliding-window Redis, SETNX concurrency lock, DLP query sanitizer, dan observability serta kontrol biaya per node via Langfuse.",
+      ],
+      en: [
+        "Architected and built an isolated Python AI microservice (FastAPI, Pydantic v2, LangGraph) behind a Go Modular Monolith gatekeeper (Fiber v3, GORM) over a private Docker network, enforcing zero direct operational DB writes, multi-tenant & RBAC propagation, SSRF media allowlisting, and fail-closed internal authentication.",
+        "Engineered an asynchronous Deterministic Parallel LangGraph pipeline backed by Redis and Taskiq workers (idempotent job locking, exponential backoff retries, and fail-safe callbacks) to keep core workflows unblocked during AI outages.",
+        "Decoupled multimodal processing between visual inspection (Gemini Vision) and OCR-first document extraction (OSS OXR), delegating 100% of financial math, variance reconciliation, and SHA-256 duplicate detection to a deterministic Pure Python verifier.",
+        "Built a Hybrid RAG Knowledge Base with PostgreSQL + pgvector, structured metadata filtering, and canonical unit normalization, alongside a multi-route AI assistant featuring tiered LLM routing (Lite/Flash/Pro), Redis sliding-window memory & SETNX concurrency locks, anti-DLP query sanitization, and Langfuse per-node observability & cost governance.",
+      ],
+    },
+    learned: {
+      id: [
+        "Mengganti pola autonomous agent swarm bebas dengan Deterministic Parallel Fan-Out Graph (LangGraph) untuk eksekusi yang prediktif, hemat token, dan rendah latensi.",
+        "Penerapan keamanan AI produksi: isolasi kalkulasi numerik dari LLM, mitigasi indirect prompt injection pada output OCR, anti-SSRF allowlisting, dan sanitasi DLP sebelum pencarian eksternal.",
+        "Orkestrasi polyglot backend (Go + Python), manajemen worker asinkron berbasis Redis/Taskiq, serta observability trace, rate-limiting, dan tata kelola biaya LLM via Langfuse.",
+      ],
+      en: [
+        "Replacing non-deterministic autonomous agent swarms with Deterministic Parallel Fan-Out Graphs (LangGraph) for predictable reliability, lower latency, and controlled token spend.",
+        "Production AI security hardening: isolating financial arithmetic from LLMs, defending against indirect prompt injection from untrusted OCR text, SSRF allowlisting, and anti-DLP query sanitization.",
+        "Polyglot backend orchestration (Go + Python), resilient async worker design with Redis/Taskiq, and per-node LLM tracing, rate-limiting, and cost governance with Langfuse.",
+      ],
+    },
+    impact: {
+      id: [
+        "Mengotomatisasi verifikasi dokumen, inspeksi visual, dan deteksi anomali biaya secara asinkron dengan akurasi perhitungan 100% deterministik tanpa risiko kesalahan hitung LLM.",
+        "Menekan biaya inferensi dan latensi respons melalui Tiered Model Routing sambil menjaga kerahasiaan data sensitif lewat batas zero-trust, kuota Redis, dan anti-DLP.",
+        "Menjaga kontinuitas sistem bisnis berkat eksekusi asinkron dengan auto-retry dan graceful fallback sehingga layanan utama tidak terhambat ketika provider AI mengalami gangguan.",
+      ],
+      en: [
+        "Automated asynchronous document verification, visual inspection, and cost-anomaly detection with 100% deterministic calculation accuracy and zero LLM math errors.",
+        "Reduced inference costs and latency via tiered model routing while protecting sensitive data through zero-trust service boundaries, Redis quotas, and anti-DLP sanitization.",
+        "Preserved operational continuity through resilient async workers with auto-retry and graceful fallbacks that prevent upstream AI failures from blocking core transactions.",
+      ],
+    },
+  },
+  {
     id: "serta-kuliner",
     role: {
       id: "Teknisi Elektrikal & Maintenance",
@@ -95,10 +158,10 @@ export const simpleExperienceData: StructuredExperienceItem[] = [
     },
     company: "PT Setya Kuliner Mandiri",
     location: "Bekasi, Indonesia ID",
-    period: "Des 2023 - Sekarang",
+    period: "Des 2023 - Nov 2026",
     duration: {
-      id: "Sedang Berjalan",
-      en: "Present",
+      id: "3 tahun",
+      en: "3 years",
     },
     type: {
       id: "Penuh Waktu",

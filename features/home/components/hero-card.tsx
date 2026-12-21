@@ -89,43 +89,51 @@ export function HeroCard() {
         >
           {lang === "id" ? (
             <>
-              Software Engineer yang berfokus pada arsitektur backend berkinerja tinggi dan sistem web modern. Membawa disiplin ketat serta presisi dari latar belakang rekayasa elektrikal/elektronika ke dalam pengembangan perangkat lunak berbasis{" "}
+              Software Developer yang berfokus pada arsitektur backend berkinerja tinggi, sistem AI produksi, dan aplikasi web modern. Membawa disiplin rekayasa serta ketahanan sistem dari latar belakang elektrikal/elektronika ke dalam backend{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 Golang (Fiber, GORM)
               </span>{" "}
-              dengan fondasi{" "}
+              berbasis{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 Clean Architecture
               </span>{" "}
-              dan{" "}
+              &amp;{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 Modular Monolith
               </span>,{" "}
-              serta antarmuka responsif{" "}
+              microservice AI{" "}
+              <span className="font-medium text-[#2D3342] dark:text-white">
+                Python (FastAPI, LangGraph, Taskiq)
+              </span>,{" "}
+              serta antarmuka{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 React/TypeScript
               </span>.{" "}
-              Aktif mengintegrasikan alur kerja AI modern seperti RAG kontekstual, vector database (Qdrant), dan arsitektur multi-agent LangGraph untuk menghasilkan sistem yang andal dan siap skala.
+              Membangun alur kerja AI deterministik siap produksi dengan Hybrid RAG (PostgreSQL + pgvector &amp; Qdrant), Redis async workers, guardrails keamanan, dan observability Langfuse.
             </>
           ) : (
             <>
-              Software Engineer specializing in high-throughput backend architecture, resilient systems, and modern web applications. Bringing engineering discipline and failure-resilient precision from an electrical/electronics background into scalable{" "}
+              Software Developer specializing in high-throughput backend architecture, production AI microservices, and modern web applications. Bringing engineering discipline and failure-resilient precision from an electrical/electronics background into scalable{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 Golang (Fiber, GORM)
               </span>{" "}
-              systems engineered with{" "}
+              systems built with{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 Clean Architecture
               </span>{" "}
-              and{" "}
+              &amp;{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 Modular Monolith
               </span>{" "}
-              principles, paired with type-safe{" "}
+              principles,{" "}
+              <span className="font-medium text-[#2D3342] dark:text-white">
+                Python (FastAPI, LangGraph, Taskiq)
+              </span>{" "}
+              AI services, and type-safe{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 React/TypeScript
               </span>{" "}
-              frontends. Actively developing agentic AI workflows, contextual RAG with vector databases (Qdrant), and LangGraph multi-agent systems built for real-world production.
+              frontends. Engineering deterministic production AI workflows with Hybrid RAG (PostgreSQL + pgvector &amp; Qdrant), Redis async workers, security guardrails, and Langfuse observability.
             </>
           )}
         </p>

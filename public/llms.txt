@@ -1,10 +1,10 @@
 # heytraa.com — Putra Rizky Nugraha
 
-> Personal portfolio, engineering showcase, and digital services by Putra Rizky Nugraha (@traa_rzkyy). Full-Stack Developer specializing in Golang Clean Architecture, Next.js, and AI Integration.
+> Personal portfolio, engineering showcase, and digital services by Putra Rizky Nugraha (@traa_rzkyy). Software Developer specializing in Golang Clean Architecture, Python AI Microservices (FastAPI, LangGraph), Hybrid RAG, and Next.js.
 
 ## About
 
-Putra Rizky Nugraha is a Full-Stack Developer based in Indonesia, building high-performance web applications and scalable backend systems. Expertise includes Golang Clean Architecture, Next.js, REST APIs, Docker, and AI integrations (RAG, multi-agent LLM systems).
+Putra Rizky Nugraha is a Software Developer based in Indonesia, building high-performance web applications, scalable polyglot backends (Golang & Python), and production AI systems. Expertise includes Golang Clean Architecture & Modular Monolith, Python (FastAPI, LangGraph, Taskiq), PostgreSQL + pgvector, Redis, Next.js, Docker, and production AI workflows (Hybrid RAG, deterministic multi-agent pipelines, LLM observability).
 
 ## Pages
 

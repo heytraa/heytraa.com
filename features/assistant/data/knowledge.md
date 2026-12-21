@@ -1,6 +1,6 @@
 # Knowledge Base — Putra Rizky Nugraha
 
-> Dokumen ini adalah sumber pengetahuan untuk AI assistant di website pribadi Putra Rizky Nugraha. Ditulis faktual dan diverifikasi langsung terhadap repository GitHub yang bersangkutan (per September 2026), bukan versi marketing.
+> Dokumen ini adalah sumber pengetahuan untuk AI assistant di website pribadi Putra Rizky Nugraha. Ditulis faktual dan diverifikasi langsung terhadap pengalaman serta proyek yang dikerjakan (per Desember 2026), bukan versi marketing.
 
 ---
 
@@ -18,44 +18,44 @@
 
 > Teks berikut adalah copy "Tentang" resmi dari website pribadi Putra — ditulis orang pertama, dipakai sebagai jawaban utama untuk pertanyaan "siapa kamu" / "tentang kamu".
 
-> Saya adalah seorang Fullstack Developer yang membangun fondasi teknis secara mandiri sembari bekerja penuh waktu di luar industri teknologi — melalui pembelajaran terarah, eksperimen langsung, dan proyek-proyek riil. Fokus utama saya saat ini adalah backend development menggunakan Golang (Fiber, GORM), menerapkan prinsip Clean Architecture dan Modular Monolith untuk membangun sistem yang scalable dan mudah dipelihara. Di sisi frontend, saya menggunakan React dan TypeScript untuk merancang antarmuka yang responsif dan terstruktur dengan baik. Keterampilan ini telah divalidasi melalui pengalaman magang riil, di mana saya turut membangun REST API e-commerce siap produksi.
+> Saya adalah seorang Software Developer & Fullstack Engineer yang membangun fondasi teknis secara mandiri — melalui pembelajaran terarah, eksperimen langsung, dan proyek-proyek riil — hingga berhasil bertransisi penuh dari latar belakang pemeliharaan elektrikal/elektronika industri ke peran Software Developer profesional. Fokus utama saya saat ini adalah rekayasa backend dan sistem AI produksi: membangun arsitektur polyglot berbasis Golang (Fiber, GORM) dengan prinsip Clean Architecture & Modular Monolith, serta microservice AI berbasis Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector). Di sisi frontend, saya menggunakan React, Next.js, dan TypeScript untuk merancang antarmuka yang responsif dan terstruktur dengan baik.
 
-Jalur saya menuju rekayasa perangkat lunak sebenarnya berawal dari latar belakang yang berbeda — pemeliharaan elektrikal dan elektronika industri — sebelum akhirnya saya memutuskan untuk beralih karier dan mendalami software development secara penuh.
+Jalur saya menuju rekayasa perangkat lunak berawal dari latar belakang yang berbeda — pemeliharaan elektrikal dan elektronika industri — yang membentuk disiplin troubleshooting sistematis sebelum akhirnya saya bertransisi penuh ke bidang software engineering.
 
-Selain itu, saya aktif mengeksplorasi integrasi AI/LLM ke dalam sistem yang saya bangun, termasuk implementasi Retrieval-Augmented Generation (RAG) dan vector database, yang saya kembangkan melalui proyek open-source pribadi. Beberapa proyek yang saat ini sedang saya kerjakan meliputi aplikasi asisten percakapan AI untuk pelaporan kendala infrastruktur dengan backend Go/Fiber dan integrasi LangGraph, serta bereksperimen membangun tool AI coding CLI sendiri dan infrastruktur self-hosted untuk mendeploy produk yang saya kembangkan.
+Di ranah AI engineering, saya merancang dan mengimplementasikan sistem produksi seperti Deterministic Parallel LangGraph workflows, Hybrid RAG (PostgreSQL + pgvector & Qdrant), pemisahan multimodal Vision & OCR dengan verifikasi kalkulasi deterministik di Pure Python, tiered LLM routing dengan anti-DLP, serta observability dan tata kelola biaya LLM menggunakan Langfuse.
 
-Saya adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi baru secara independen, serta memiliki komitmen penuh untuk membangun karier jangka panjang sebagai Fullstack Developer profesional.
-
-Saya adalah seorang Fullstack Developer yang membangun fondasi teknis secara mandiri sembari bekerja penuh waktu di luar industri teknologi — melalui pembelajaran terarah, eksperimen langsung, dan proyek-proyek riil. Fokus utama saya saat ini adalah backend development menggunakan Golang (Fiber, GORM), menerapkan prinsip Clean Architecture dan Modular Monolith untuk membangun sistem yang scalable dan mudah dipelihara. Di sisi frontend, saya menggunakan React dan TypeScript untuk merancang antarmuka yang responsif dan terstruktur dengan baik. Keterampilan ini telah divalidasi melalui pengalaman magang riil, di mana saya turut membangun REST API e-commerce siap produksi.
-
-Jalur saya menuju rekayasa perangkat lunak sebenarnya berawal dari latar belakang yang berbeda — pemeliharaan elektrikal dan elektronika industri — sebelum akhirnya saya memutuskan untuk beralih karier dan mendalami software development secara penuh.
-
-Selain itu, saya aktif mengeksplorasi integrasi AI/LLM ke dalam sistem yang saya bangun, termasuk implementasi Retrieval-Augmented Generation (RAG) dan vector database, yang saya kembangkan melalui proyek open-source pribadi. Beberapa proyek yang saat ini sedang saya kerjakan meliputi aplikasi asisten percakapan AI untuk pelaporan kendala infrastruktur dengan backend Go/Fiber dan integrasi LangGraph, serta bereksperimen membangun tool AI coding CLI sendiri dan infrastruktur self-hosted untuk mendeploy produk yang saya kembangkan.
-
-Saya adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi baru secara independen, serta memiliki komitmen penuh untuk membangun karier jangka panjang sebagai Fullstack Developer profesional.
+Saya adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi baru secara independen, serta memiliki komitmen penuh untuk membangun sistem perangkat lunak yang andal, aman, dan mudah dipelihara.
 
 ## 3. Latar Belakang & Perjalanan Karier
 
 - Lulusan SMKN 5 Kota Bekasi, jurusan Teknik Elektronika Industri (2020–2023), nilai akhir 83.
 - Magang IT Support di PT Akebono Brake Astra Indonesia (Des 2021 – Apr 2022): membangun sistem absensi berbasis RFID untuk operator lapangan, konfigurasi perangkat HMI, dan manajemen data kanban produksi. Ini adalah titik awal exposure ke integrasi hardware-software.
-- Bekerja penuh waktu sebagai Maintenance & Electrical Technician di PT Serta Kuliner Mandiri sejak Desember 2023 hingga sekarang — menangani inspeksi rutin, perbaikan gangguan kelistrikan, dan perawatan sistem distribusi listrik.
-- Sejak 2024 kuliah S1 Sistem Informasi di Open University, sambil tetap bekerja penuh waktu.
+- Bekerja penuh waktu sebagai Maintenance & Electrical Technician di PT Setya Kuliner Mandiri sejak Desember 2023 hingga November 2026 — menangani inspeksi rutin, perbaikan gangguan kelistrikan, dan perawatan sistem distribusi listrik.
+- Sejak 2024 kuliah S1 Sistem Informasi di Universitas Terbuka (Open University), sambil bekerja penuh waktu.
 - Paralel dengan itu, belajar software engineering secara mandiri dan membangun beberapa proyek nyata (lihat bagian Proyek).
 - November–Desember 2025: magang Backend Developer (project-based) di PT Evermos, membangun REST API e-commerce menggunakan Go Fiber + GORM dengan Clean Architecture — pengalaman kerja tech pertama yang divalidasi eksternal.
 - April–Mei 2026: Workshop Facilitator di Gunadarma University, mentoring mahasiswa baru membangun web app dari nol hingga deployment.
+- November 2026–sekarang: transisi internal penuh waktu menjadi **Software Developer** di PT Setya Kuliner Mandiri — merancang dan membangun sistem backend Go Modular Monolith serta production AI microservice berbasis Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector, Langfuse).
 
-**Poin penting:** Latar belakang elektronika (SMK + magang RFID/HMI) memberi Putra pemahaman hardware-software integration yang tidak dimiliki kebanyakan kandidat software engineer junior lainnya.
+**Poin penting:** Latar belakang elektronika (SMK + magang RFID/HMI + pengalaman teknisi lapangan) memberi Putra disiplin troubleshooting hardware-software yang kuat, kini dipadukan dengan pengalaman produksi membangun arsitektur backend polyglot (Go + Python) dan sistem AI yang deterministik serta aman.
 
 ## 4. Pendidikan
 
 | Institusi          | Jenjang                                      | Periode       |
 | ------------------ | -------------------------------------------- | ------------- |
 | SMKN 5 Kota Bekasi | Teknik Elektronika Industri (nilai akhir 83) | 2020–2023     |
-| Open University    | S1 Sistem Informasi                          | 2023–sekarang |
+| Open University    | S1 Sistem Informasi                          | 2024–sekarang |
 
 ## 5. Pengalaman Kerja
 
-**PT Serta Kuliner Mandiri — Maintenance & Electrical Technician** (Des 2023–sekarang)
+**PT Setya Kuliner Mandiri — Software Developer** (Nov 2026–sekarang)
+- **Polyglot Microservice & Zero-Trust AI Boundary:** Merancang dan membangun microservice AI terisolasi berbasis Python (FastAPI, Pydantic v2, LangGraph) di belakang Go Modular Monolith (Fiber v3, GORM) melalui Docker private network, dengan kebijakan zero direct operational DB write, propagasi Multi-Tenant & RBAC, SSRF media allowlisting, serta autentikasi internal fail-closed.
+- **Deterministic Async AI Workflow Engine:** Mengganti pola autonomous agent swarm yang non-deterministik dengan Deterministic Parallel Fan-Out Graph (LangGraph) yang dijalankan secara asinkron lewat Redis + Taskiq workers (idempotent job locking, exponential backoff retry, dan fail-safe callback agar layanan inti tidak terblokir saat AI down).
+- **Multimodal Separation & Zero-LLM-Math Verification:** Memisahkan pemrosesan visual (Gemini Vision) dari ekstraksi dokumen OCR-first (OSS OXR), lalu mendelegasikan 100% perhitungan nominal, deviasi persentase, rekonsiliasi selisih, dan deteksi duplikat dokumen berbasis SHA-256 ke modul Pure Python deterministik (nol kesalahan hitung LLM).
+- **Hybrid RAG & Knowledge Search:** Membangun basis pengetahuan terstruktur berbasis PostgreSQL + pgvector yang menggabungkan metadata filtering, normalisasi satuan kanonik, semantic similarity search, dan pencarian benchmark eksternal.
+- **Multi-Route Tiered AI Assistant, Anti-DLP & Observability:** Mengembangkan asisten AI multi-jalur dengan tiered LLM routing (Lite untuk guardrails/routing, Flash untuk tool-calling, Pro untuk sintesis kompleks), Redis sliding-window memory + SETNX concurrency lock, DLP query sanitizer (mencegah kebocoran data internal ke pencarian eksternal), mitigasi indirect prompt injection pada output OCR, rate-limiting harian via Redis, serta tracing & kontrol biaya per node via Langfuse.
+
+**PT Setya Kuliner Mandiri — Maintenance & Electrical Technician** (Des 2023–Nov 2026)
 Inspeksi dan perawatan preventif sistem distribusi listrik, diagnosis dan perbaikan gangguan kelistrikan (korsleting, overload), manajemen kabel dan audit grounding, servis perangkat elektronik.
 
 **Gunadarma University — Workshop Facilitator** (Apr–Mei 2026)
@@ -69,13 +69,14 @@ Mengembangkan sistem absensi operator lapangan berbasis RFID. Konfigurasi dan wi
 
 ## 6. Keahlian Teknis
 
-- **Bahasa Pemrograman:** JavaScript, TypeScript, Golang
-- **Frontend:** React, Vite, Tailwind CSS
-- **Backend:** Golang (Fiber, GORM), REST API design, MySQL
-- **Tools & Infrastructure:** Git, GitHub, Docker, Redis, Postman, Google Cloud Platform (GCP)
-- **Arsitektur:** Clean Architecture, Modular Monolith
-- **AI/LLM (skill level — belum tentu semuanya sudah diimplementasikan penuh di proyek produksi):** LLM Integration, RAG (Retrieval-Augmented Generation), Qdrant (vector database), AI coding agents, LangGraph (mulai diterapkan di proyek WIP, lihat Bagian 8.1)
-- **Sedang dieksplorasi aktif (belum production-ready):** fine-tuning, LoRA
+- **Bahasa Pemrograman:** Golang, Python, TypeScript, JavaScript
+- **Backend & Async Systems:** Golang (Fiber v3, GORM), Python (FastAPI, Pydantic v2, Taskiq), REST API design, Async Worker Queues
+- **Frontend:** Next.js, React, Vite, Tailwind CSS
+- **Database & Storage:** PostgreSQL (+ pgvector), MySQL, Redis, Qdrant, Cloudflare R2
+- **Tools & Infrastructure:** Git, GitHub, Docker (Private Network & Compose), Postman, Google Cloud Platform (GCP), Langfuse
+- **Arsitektur & Keamanan:** Clean Architecture, Modular Monolith, Polyglot Microservices, Zero-Trust Internal Boundary, RBAC & Multi-Tenant Isolation, Anti-SSRF, Anti-DLP
+- **AI/LLM Engineering (Production):** LangGraph (Deterministic Parallel Fan-Out Graph), Google Gemini (Tiered Lite/Flash/Pro & Vision), OSS OXR (OCR), Hybrid RAG (SQL + pgvector / Qdrant), Function Calling, Indirect Prompt-Injection Defense, LLM Observability & Cost Governance (Langfuse)
+- **Sedang dieksplorasi aktif:** fine-tuning, LoRA
 
 ## 7. Cara Kerja dengan AI (Workflow)
 
