@@ -48,7 +48,7 @@ Saya adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi ba
 - **Deterministic Async AI Workflow Engine:** Mengganti pola autonomous agent swarm yang non-deterministik dengan Deterministic Parallel Fan-Out Graph (LangGraph) yang dijalankan secara asinkron lewat Redis + Taskiq workers (idempotent job locking, exponential backoff retry, dan fail-safe callback agar layanan inti tidak terblokir saat AI down).
 - **Multimodal Separation & Zero-LLM-Math Verification:** Memisahkan pemrosesan visual (Vision LLM) dari ekstraksi dokumen OCR-first (OSS OXR), lalu mendelegasikan 100% perhitungan nominal, deviasi persentase, rekonsiliasi selisih, dan deteksi duplikat dokumen berbasis SHA-256 ke modul Pure Python deterministik (nol kesalahan hitung LLM).
 - **Hybrid RAG & Knowledge Search:** Membangun basis pengetahuan terstruktur berbasis PostgreSQL + pgvector yang menggabungkan metadata filtering, normalisasi satuan kanonik, semantic similarity search, dan pencarian benchmark eksternal.
-- **Multi-Route Tiered AI Assistant, Anti-DLP & Observability:** Mengembangkan asisten AI multi-jalur dengan tiered LLM routing (Lite untuk guardrails/routing, Flash untuk tool-calling, Pro untuk sintesis kompleks), Redis sliding-window memory + SETNX concurrency lock, DLP query sanitizer (mencegah kebocoran data internal ke pencarian eksternal), mitigasi indirect prompt injection pada output OCR, rate-limiting harian via Redis, serta tracing & kontrol biaya per node via Langfuse.
+- **Multi-Route Tiered AI Assistant, Anti-DLP & Observability:** Mengembangkan asisten AI multi-jalur dengan LLM routing (guardrails/routing, tool-calling, hingga sintesis kompleks), Redis sliding-window memory + SETNX concurrency lock, DLP query sanitizer (mencegah kebocoran data internal ke pencarian eksternal), mitigasi indirect prompt injection pada output OCR, rate-limiting harian via Redis, serta tracing & kontrol biaya per node via Langfuse.
 
 **Gunadarma University — Workshop Facilitator** (Apr–Mei 2026)
 Mentoring mahasiswa baru membangun web app dari environment setup lokal hingga deployment. Mengajar HTML semantik dan struktur web dasar, membantu troubleshooting konfigurasi code editor.
@@ -67,7 +67,7 @@ Mengembangkan sistem absensi operator lapangan berbasis RFID. Konfigurasi dan wi
 - **Database & Storage:** PostgreSQL (+ pgvector), MySQL, Redis, Qdrant, Cloudflare R2
 - **Tools & Infrastructure:** Git, GitHub, Docker (Private Network & Compose), Postman, Google Cloud Platform (GCP), Langfuse
 - **Arsitektur & Keamanan:** Clean Architecture, Modular Monolith, Polyglot Microservices, Zero-Trust Internal Boundary, RBAC & Multi-Tenant Isolation, Anti-SSRF, Anti-DLP
-- **AI/LLM Engineering (Production):** LangGraph (Deterministic Parallel Fan-Out Graph), Multimodal & Tiered LLMs (Lite/Flash/Pro & Vision), OSS OXR (OCR), Hybrid RAG (SQL + pgvector / Qdrant), Function Calling, Indirect Prompt-Injection Defense, LLM Observability & Cost Governance (Langfuse)
+- **AI/LLM Engineering (Production):** LangGraph (Deterministic Parallel Fan-Out Graph), Multimodal & Tiered LLMs (LLM Routing & Vision), OSS OXR (OCR), Hybrid RAG (SQL + pgvector / Qdrant), Function Calling, Indirect Prompt-Injection Defense, LLM Observability & Cost Governance (Langfuse)
 - **Sedang dieksplorasi aktif:** fine-tuning, LoRA
 
 ## 7. Cara Kerja dengan AI (Workflow)
