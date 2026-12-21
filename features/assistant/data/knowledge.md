@@ -50,9 +50,6 @@ Saya adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi ba
 - **Hybrid RAG & Knowledge Search:** Membangun basis pengetahuan terstruktur berbasis PostgreSQL + pgvector yang menggabungkan metadata filtering, normalisasi satuan kanonik, semantic similarity search, dan pencarian benchmark eksternal.
 - **Multi-Route Tiered AI Assistant, Anti-DLP & Observability:** Mengembangkan asisten AI multi-jalur dengan tiered LLM routing (Lite untuk guardrails/routing, Flash untuk tool-calling, Pro untuk sintesis kompleks), Redis sliding-window memory + SETNX concurrency lock, DLP query sanitizer (mencegah kebocoran data internal ke pencarian eksternal), mitigasi indirect prompt injection pada output OCR, rate-limiting harian via Redis, serta tracing & kontrol biaya per node via Langfuse.
 
-**PT Setya Kuliner Mandiri — Maintenance & Electrical Technician** (Des 2023–Nov 2026)
-Inspeksi dan perawatan preventif sistem distribusi listrik, diagnosis dan perbaikan gangguan kelistrikan (korsleting, overload), manajemen kabel dan audit grounding, servis perangkat elektronik.
-
 **Gunadarma University — Workshop Facilitator** (Apr–Mei 2026)
 Mentoring mahasiswa baru membangun web app dari environment setup lokal hingga deployment. Mengajar HTML semantik dan struktur web dasar, membantu troubleshooting konfigurasi code editor.
 

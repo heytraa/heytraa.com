@@ -151,65 +151,6 @@ export const simpleExperienceData: StructuredExperienceItem[] = [
     },
   },
   {
-    id: "serta-kuliner",
-    role: {
-      id: "Teknisi Elektrikal & Maintenance",
-      en: "Maintenance & Electrical Technician",
-    },
-    company: "PT Setya Kuliner Mandiri",
-    location: "Bekasi, Indonesia ID",
-    period: "Des 2023 - Nov 2026",
-    duration: {
-      id: "3 tahun",
-      en: "3 years",
-    },
-    type: {
-      id: "Penuh Waktu",
-      en: "Full-time",
-    },
-    workMode: {
-      id: "Onsite",
-      en: "Onsite",
-    },
-    initials: "SKM",
-    logo: "/images/experience/skm.jpg",
-    accentColor: "#689F99",
-    tasks: {
-      id: [
-        "Melakukan inspeksi preventif berkala pada sistem distribusi elektrikal dan perangkat elektronik utama.",
-        "Mendiagnosis serta menyelesaikan kendala kelistrikan kompleks (korsleting, beban berlebih, bahaya kabel) dengan respon cepat.",
-        "Menjaga kontinuitas suplai daya dan standar keselamatan melalui manajemen kabel rapi dan audit grounding rutin.",
-      ],
-      en: [
-        "Conducted routine inspections and preventive maintenance on electrical distribution systems and electronic equipment.",
-        "Diagnosed and resolved complex electrical faults (short circuits, overloads, wiring hazards) with rapid turnaround times.",
-        "Maintained power continuity and system safety through structured cable management and regular grounding audits.",
-      ],
-    },
-    learned: {
-      id: [
-        "Disiplin pemecahan masalah perangkat keras di bawah tekanan tinggi dan target uptime ketat.",
-        "Kepatuhan ketat terhadap standar keselamatan kerja (K3) dan regulasi kelistrikan industri.",
-        "Koordinasi tim operasional lintas divisi untuk menjamin kelancaran fungsi fasilitas.",
-      ],
-      en: [
-        "Hardware troubleshooting discipline under operational pressure with strict uptime requirements.",
-        "Strict adherence to occupational health & safety (K3) and electrical safety codes.",
-        "Cross-functional operational coordination ensuring facility integrity.",
-      ],
-    },
-    impact: {
-      id: [
-        "Menjamin ketersediaan daya dan operasional peralatan mencapai standar uptime 100%.",
-        "Mencegah potensi bahaya korsleting dan meminimalkan kerugian downtime bisnis operasional.",
-      ],
-      en: [
-        "Maintained continuous power availability and near 100% operational equipment uptime.",
-        "Eliminated electrical hazard risks and avoided costly business downtime.",
-      ],
-    },
-  },
-  {
     id: "gunadarma-workshop",
     role: {
       id: "Fasilitator Workshop Pemrograman Web",
