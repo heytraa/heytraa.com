@@ -94,7 +94,7 @@ export const simpleExperienceData: StructuredExperienceItem[] = [
       en: "Software Developer",
     },
     company: "PT Setya Kuliner Mandiri",
-    location: "Bekasi, Indonesia ID",
+    location: "Jakarta Selatan, Indonesia ID",
     period: "Nov 2026 - Sekarang",
     duration: {
       id: "Sedang Berjalan",

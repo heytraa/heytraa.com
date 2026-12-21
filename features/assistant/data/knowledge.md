@@ -43,7 +43,7 @@ Saya adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi ba
 
 ## 5. Pengalaman Kerja
 
-**PT Setya Kuliner Mandiri — Software Developer** (Nov 2026–sekarang)
+**PT Setya Kuliner Mandiri (Jakarta Selatan) — Software Developer** (Nov 2026–sekarang)
 - **Polyglot Microservice & Zero-Trust AI Boundary:** Merancang dan membangun microservice AI terisolasi berbasis Python (FastAPI, Pydantic v2, LangGraph) di belakang Go Modular Monolith (Fiber v3, GORM) melalui Docker private network, dengan kebijakan zero direct operational DB write, propagasi Multi-Tenant & RBAC, SSRF media allowlisting, serta autentikasi internal fail-closed.
 - **Deterministic Async AI Workflow Engine:** Mengganti pola autonomous agent swarm yang non-deterministik dengan Deterministic Parallel Fan-Out Graph (LangGraph) yang dijalankan secara asinkron lewat Redis + Taskiq workers (idempotent job locking, exponential backoff retry, dan fail-safe callback agar layanan inti tidak terblokir saat AI down).
 - **Multimodal Separation & Zero-LLM-Math Verification:** Memisahkan pemrosesan visual (Vision LLM) dari ekstraksi dokumen OCR-first (OSS OXR), lalu mendelegasikan 100% perhitungan nominal, deviasi persentase, rekonsiliasi selisih, dan deteksi duplikat dokumen berbasis SHA-256 ke modul Pure Python deterministik (nol kesalahan hitung LLM).
