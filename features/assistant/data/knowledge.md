@@ -18,9 +18,7 @@
 
 > Teks berikut adalah copy "Tentang" resmi dari website pribadi Putra — ditulis orang pertama, dipakai sebagai jawaban utama untuk pertanyaan "siapa kamu" / "tentang kamu".
 
-> Saya adalah seorang Software Developer & Fullstack Engineer yang membangun fondasi teknis secara mandiri — melalui pembelajaran terarah, eksperimen langsung, dan proyek-proyek riil — hingga berhasil bertransisi penuh dari latar belakang pemeliharaan elektrikal/elektronika industri ke peran Software Developer profesional. Fokus utama saya saat ini adalah rekayasa backend dan sistem AI produksi: membangun arsitektur polyglot berbasis Golang (Fiber, GORM) dengan prinsip Clean Architecture & Modular Monolith, serta microservice AI berbasis Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector). Di sisi frontend, saya menggunakan React, Next.js, dan TypeScript untuk merancang antarmuka yang responsif dan terstruktur dengan baik.
-
-Jalur saya menuju rekayasa perangkat lunak berawal dari latar belakang yang berbeda — pemeliharaan elektrikal dan elektronika industri — yang membentuk disiplin troubleshooting sistematis sebelum akhirnya saya bertransisi penuh ke bidang software engineering.
+> Saya adalah seorang Software Developer & Fullstack Engineer yang berfokus pada perancangan sistem backend berkinerja tinggi dan sistem AI siap produksi. Fokus utama saya saat ini adalah membangun arsitektur polyglot berbasis Golang (Fiber, GORM) dengan prinsip Clean Architecture & Modular Monolith, serta microservice AI berbasis Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector). Di sisi frontend, saya menggunakan React, Next.js, dan TypeScript untuk merancang antarmuka yang responsif dan terstruktur dengan baik.
 
 Di ranah AI engineering, saya merancang dan mengimplementasikan sistem produksi seperti Deterministic Parallel LangGraph workflows, Hybrid RAG (PostgreSQL + pgvector & Qdrant), pemisahan multimodal Vision & OCR dengan verifikasi kalkulasi deterministik di Pure Python, tiered LLM routing dengan anti-DLP, serta observability dan tata kelola biaya LLM menggunakan Langfuse.
 
@@ -28,16 +26,13 @@ Saya adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi ba
 
 ## 3. Latar Belakang & Perjalanan Karier
 
-- Lulusan SMKN 5 Kota Bekasi, jurusan Teknik Elektronika Industri (2020–2023), nilai akhir 83.
-- Magang IT Support di PT Akebono Brake Astra Indonesia (Des 2021 – Apr 2022): membangun sistem absensi berbasis RFID untuk operator lapangan, konfigurasi perangkat HMI, dan manajemen data kanban produksi. Ini adalah titik awal exposure ke integrasi hardware-software.
-- Bekerja penuh waktu sebagai Maintenance & Electrical Technician di PT Setya Kuliner Mandiri sejak Desember 2023 hingga November 2026 — menangani inspeksi rutin, perbaikan gangguan kelistrikan, dan perawatan sistem distribusi listrik.
-- Sejak 2024 kuliah S1 Sistem Informasi di Universitas Terbuka (Open University), sambil bekerja penuh waktu.
-- Paralel dengan itu, belajar software engineering secara mandiri dan membangun beberapa proyek nyata (lihat bagian Proyek).
+- Sejak 2024 kuliah S1 Sistem Informasi di Universitas Terbuka (Open University).
+- Paralel dengan itu, mendalami software engineering secara intensif dan membangun berbagai proyek nyata (lihat bagian Proyek).
 - November–Desember 2025: magang Backend Developer (project-based) di PT Evermos, membangun REST API e-commerce menggunakan Go Fiber + GORM dengan Clean Architecture — pengalaman kerja tech pertama yang divalidasi eksternal.
 - April–Mei 2026: Workshop Facilitator di Gunadarma University, mentoring mahasiswa baru membangun web app dari nol hingga deployment.
-- November 2026–sekarang: transisi internal penuh waktu menjadi **Software Developer** di PT Setya Kuliner Mandiri — merancang dan membangun sistem backend Go Modular Monolith serta production AI microservice berbasis Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector, Langfuse).
+- November 2026–sekarang: **Software Developer** di PT Setya Kuliner Mandiri — merancang dan membangun sistem backend Go Modular Monolith serta production AI microservice berbasis Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector, Langfuse).
 
-**Poin penting:** Latar belakang elektronika (SMK + magang RFID/HMI + pengalaman teknisi lapangan) memberi Putra disiplin troubleshooting hardware-software yang kuat, kini dipadukan dengan pengalaman produksi membangun arsitektur backend polyglot (Go + Python) dan sistem AI yang deterministik serta aman.
+**Poin penting:** Putra memiliki pengalaman produksi membangun arsitektur backend polyglot (Go + Python) dan sistem AI yang deterministik, aman, serta tahan gangguan.
 
 ## 4. Pendidikan
 

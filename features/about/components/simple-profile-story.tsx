@@ -31,14 +31,8 @@ export function SimpleProfileStory() {
       <div className="space-y-3 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed sm:leading-7">
         <p>
           {lang === "id"
-            ? "Putra Rizky Nugraha adalah seorang Software Developer & Fullstack Engineer yang membangun fondasi teknis secara mandiri — melalui pembelajaran terarah, eksperimen langsung, dan proyek-proyek riil — hingga bertransisi penuh ke peran Software Developer profesional. Fokus utama saya saat ini adalah backend engineering dan sistem AI produksi menggunakan Golang (Fiber, GORM) dengan prinsip Clean Architecture & Modular Monolith, serta Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector). Di sisi frontend, saya menggunakan React, Next.js, dan TypeScript untuk merancang antarmuka yang responsif dan terstruktur dengan baik."
-            : "Putra Rizky Nugraha is a Software Developer & Fullstack Engineer who built his technical foundation independently — through self-directed learning, hands-on experimentation, and real-world projects — before transitioning full-time into professional software engineering. My primary focus right now is backend architecture and production AI systems using Golang (Fiber, GORM) with Clean Architecture & Modular Monolith principles, paired with Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector). On the frontend side, I use React, Next.js, and TypeScript to build responsive, well-structured interfaces."}
-        </p>
-
-        <p>
-          {lang === "id"
-            ? "Jalur saya menuju rekayasa perangkat lunak berawal dari latar belakang yang berbeda — pemeliharaan elektrikal dan elektronika industri — yang membentuk disiplin troubleshooting sistematis sebelum akhirnya saya bertransisi penuh menjadi Software Developer."
-            : "My path into software engineering started from a different background — industrial electronics and electrical maintenance — which shaped my systematic troubleshooting discipline before transitioning full-time into a Software Developer role."}
+            ? "Putra Rizky Nugraha adalah seorang Software Developer & Fullstack Engineer yang berfokus pada perancangan sistem backend berkinerja tinggi dan sistem AI siap produksi. Fokus utama saya saat ini adalah backend engineering menggunakan Golang (Fiber, GORM) dengan prinsip Clean Architecture & Modular Monolith, serta Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector). Di sisi frontend, saya menggunakan React, Next.js, dan TypeScript untuk merancang antarmuka yang responsif dan terstruktur dengan baik."
+            : "Putra Rizky Nugraha is a Software Developer & Fullstack Engineer focused on engineering high-throughput backend systems and production-ready AI architectures. My primary focus right now is backend engineering using Golang (Fiber, GORM) with Clean Architecture & Modular Monolith principles, paired with Python (FastAPI, LangGraph, Taskiq, Redis, PostgreSQL + pgvector). On the frontend side, I use React, Next.js, and TypeScript to build responsive, well-structured interfaces."}
         </p>
 
         <p>

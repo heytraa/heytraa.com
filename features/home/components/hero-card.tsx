@@ -89,7 +89,7 @@ export function HeroCard() {
         >
           {lang === "id" ? (
             <>
-              Software Developer yang berfokus pada arsitektur backend berkinerja tinggi, sistem AI produksi, dan aplikasi web modern. Membawa disiplin rekayasa serta ketahanan sistem dari latar belakang elektrikal/elektronika ke dalam backend{" "}
+              Software Developer yang berfokus pada arsitektur backend berkinerja tinggi, sistem AI produksi, dan aplikasi web modern. Merancang sistem skalabel dengan backend{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 Golang (Fiber, GORM)
               </span>{" "}
@@ -113,7 +113,7 @@ export function HeroCard() {
             </>
           ) : (
             <>
-              Software Developer specializing in high-throughput backend architecture, production AI microservices, and modern web applications. Bringing engineering discipline and failure-resilient precision from an electrical/electronics background into scalable{" "}
+              Software Developer specializing in high-throughput backend architecture, production AI microservices, and modern web applications. Engineering scalable{" "}
               <span className="font-medium text-[#2D3342] dark:text-white">
                 Golang (Fiber, GORM)
               </span>{" "}
@@ -133,7 +133,7 @@ export function HeroCard() {
               <span className="font-medium text-[#2D3342] dark:text-white">
                 React/TypeScript
               </span>{" "}
-              frontends. Engineering deterministic production AI workflows with Hybrid RAG (PostgreSQL + pgvector &amp; Qdrant), Redis async workers, security guardrails, and Langfuse observability.
+              frontends. Delivering deterministic production AI workflows with Hybrid RAG (PostgreSQL + pgvector &amp; Qdrant), Redis async workers, security guardrails, and Langfuse observability.
             </>
           )}
         </p>
