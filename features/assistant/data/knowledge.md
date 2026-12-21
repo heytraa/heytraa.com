@@ -46,7 +46,7 @@ Saya adalah seorang pembelajar mandiri yang terbiasa mengeksplorasi teknologi ba
 **PT Setya Kuliner Mandiri — Software Developer** (Nov 2026–sekarang)
 - **Polyglot Microservice & Zero-Trust AI Boundary:** Merancang dan membangun microservice AI terisolasi berbasis Python (FastAPI, Pydantic v2, LangGraph) di belakang Go Modular Monolith (Fiber v3, GORM) melalui Docker private network, dengan kebijakan zero direct operational DB write, propagasi Multi-Tenant & RBAC, SSRF media allowlisting, serta autentikasi internal fail-closed.
 - **Deterministic Async AI Workflow Engine:** Mengganti pola autonomous agent swarm yang non-deterministik dengan Deterministic Parallel Fan-Out Graph (LangGraph) yang dijalankan secara asinkron lewat Redis + Taskiq workers (idempotent job locking, exponential backoff retry, dan fail-safe callback agar layanan inti tidak terblokir saat AI down).
-- **Multimodal Separation & Zero-LLM-Math Verification:** Memisahkan pemrosesan visual (Gemini Vision) dari ekstraksi dokumen OCR-first (OSS OXR), lalu mendelegasikan 100% perhitungan nominal, deviasi persentase, rekonsiliasi selisih, dan deteksi duplikat dokumen berbasis SHA-256 ke modul Pure Python deterministik (nol kesalahan hitung LLM).
+- **Multimodal Separation & Zero-LLM-Math Verification:** Memisahkan pemrosesan visual (Vision LLM) dari ekstraksi dokumen OCR-first (OSS OXR), lalu mendelegasikan 100% perhitungan nominal, deviasi persentase, rekonsiliasi selisih, dan deteksi duplikat dokumen berbasis SHA-256 ke modul Pure Python deterministik (nol kesalahan hitung LLM).
 - **Hybrid RAG & Knowledge Search:** Membangun basis pengetahuan terstruktur berbasis PostgreSQL + pgvector yang menggabungkan metadata filtering, normalisasi satuan kanonik, semantic similarity search, dan pencarian benchmark eksternal.
 - **Multi-Route Tiered AI Assistant, Anti-DLP & Observability:** Mengembangkan asisten AI multi-jalur dengan tiered LLM routing (Lite untuk guardrails/routing, Flash untuk tool-calling, Pro untuk sintesis kompleks), Redis sliding-window memory + SETNX concurrency lock, DLP query sanitizer (mencegah kebocoran data internal ke pencarian eksternal), mitigasi indirect prompt injection pada output OCR, rate-limiting harian via Redis, serta tracing & kontrol biaya per node via Langfuse.
 
@@ -70,7 +70,7 @@ Mengembangkan sistem absensi operator lapangan berbasis RFID. Konfigurasi dan wi
 - **Database & Storage:** PostgreSQL (+ pgvector), MySQL, Redis, Qdrant, Cloudflare R2
 - **Tools & Infrastructure:** Git, GitHub, Docker (Private Network & Compose), Postman, Google Cloud Platform (GCP), Langfuse
 - **Arsitektur & Keamanan:** Clean Architecture, Modular Monolith, Polyglot Microservices, Zero-Trust Internal Boundary, RBAC & Multi-Tenant Isolation, Anti-SSRF, Anti-DLP
-- **AI/LLM Engineering (Production):** LangGraph (Deterministic Parallel Fan-Out Graph), Google Gemini (Tiered Lite/Flash/Pro & Vision), OSS OXR (OCR), Hybrid RAG (SQL + pgvector / Qdrant), Function Calling, Indirect Prompt-Injection Defense, LLM Observability & Cost Governance (Langfuse)
+- **AI/LLM Engineering (Production):** LangGraph (Deterministic Parallel Fan-Out Graph), Multimodal & Tiered LLMs (Lite/Flash/Pro & Vision), OSS OXR (OCR), Hybrid RAG (SQL + pgvector / Qdrant), Function Calling, Indirect Prompt-Injection Defense, LLM Observability & Cost Governance (Langfuse)
 - **Sedang dieksplorasi aktif:** fine-tuning, LoRA
 
 ## 7. Cara Kerja dengan AI (Workflow)
